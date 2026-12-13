@@ -1,6 +1,6 @@
 # 📋 Historias de Usuario concretas por proyecto
 
-Selecciona el proyecto elegido en el [catálogo genérico](01-proyectos.md) y abre su versión concreta. Cada enlace conserva las diez historias comunes, sustituyendo el concepto genérico por recursos, acciones y resultados propios del proyecto.
+Selecciona el proyecto elegido en el [catálogo genérico](02-proyectos.md) y abre su versión concreta. Cada enlace conserva las diez historias comunes, sustituyendo el concepto genérico por recursos, acciones y resultados propios del proyecto.
 
 1. [Venta de entradas de cine](proyectos-con-historias-concretas/01-cine.md)
 2. [Peluquería / Barbería](proyectos-con-historias-concretas/02-peluqueria.md)

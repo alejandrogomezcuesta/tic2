@@ -85,8 +85,11 @@ nav:
   - Segundo trimestre:
 #    - Listado de sesiones: ingenieria-software/sesiones.md
     - 2 Ingenieria del software:
-        - 2.1 Elección de proyecto: ingenieria-software/analisis/01-proyectos.md
-        - 2.2 Proyectos elegidos: ingenieria-software/analisis/03-proyectos-seleccionados.md
+      - 2.1 Introducción a la transformación digital y el trabajo en equipo: ingenieria-software/analisis/01-introduccion-a-la-transformacion-digital.md
+      - 2.2 Proyectos: ingenieria-software/analisis/02-proyectos.md
+      - 2.3 Proyectos seleccionados: ingenieria-software/analisis/03-proyectos-seleccionados.md
+      - 2.4 Análisis de la competencia: ingenieria-software/analisis/04-analisis-competencia.md
+      - 2.5 Metodologías de desarrollo: ingenieria-software/analisis/05-metodologias-de-desarrollo.md
 #        - Historias de usuario: ingenieria-software/analisis/02-proyectos-e-historias-concretos.md
 #        - 📋 Backlog de Historias de Usuario: ingenieria-software/analisis/historias_de_usuario.md
 #        - "🚀 HITO 1 — SESIÓN 1: Nace nuestra Startup": ingenieria-software/analisis/hito1_sesión1.md

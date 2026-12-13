@@ -1,21 +1,5 @@
 # Elección de proyecto
 
-## Introducción a la transformación digital y el trabajo en equipo
-
-A partir de hoy la clase funciona como un estudio de desarrollo de software. No vamos a memorizar teoría para exámenes tradicionales; vamos a crear una aplicación digital real en parejas a lo largo de todo el curso
-
-Vamos a ver estos puntos:
-
-* [La industria del desarrollo de software](https://lopegonzalez.es/eso-y-bachillerato/tic-ii-2o-bachillerato/tema-4-la-industria-del-desarrollo-de-software/) **Solo el punto de introducción**.
-* [Transformación digital](https://lopegonzalez.es/eso-y-bachillerato/tic-ii-2o-bachillerato/tema-4-la-industria-del-desarrollo-de-software/#41-transformacion-digital)
-* [Trabajo en equipo y mejora continua](https://lopegonzalez.es/eso-y-bachillerato/tic-ii-2o-bachillerato/tema-2-ingenieria-del-software/#25-trabajo-en-equipo-y-mejora-continua)
-
-Hoy empezamos el **Hito 1: Lanzar vuestra startup**. Lo primero es entender qué es la **transformación digital**: usar el software para coger un proceso cotidiano que antes se hacía de forma manual o lenta (comprar una entrada de cine en taquilla, pedir cita médica por teléfono o reservar una pista de pádel en una libreta) y convertirlo en un servicio digital accesible desde cualquier sitio.
-
-Trabajaremos en **parejas** de forma colaborativa: los dos pensáis, los dos diseñáis, los dos programáis y los dos firmáis como coautores cada avance del proyecto.
-
-## Elige un proyecto
-
 Todas las siguientes opciones de software comparten el mismo modelo técnico subyacente y la misma lógica de negocio:
 
 1. **Venta de entradas de cine (Proyecto Base):** Selección de película, pase/sesión, sala, elección de asientos y generación del ticket con código QR.
