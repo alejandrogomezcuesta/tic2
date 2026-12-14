@@ -16,10 +16,10 @@ Una vez dentro de trello, en la parte inferior, vemos que podemos crear un table
 Una vez ya en la sección  *manual* de trello, hacemos clic en el logo de trello en la parte superior izquierda de la pantalla.
 ![alt text](image-5.png)
 
-Y elegimos crear un trello basado en scrum
+Y elegimos crear un tablero de trello nuevo.
 ![alt text](image-6.png)
 
-Y elegimos la opción *Crear un tabler nuevo* (no te pierdas entre todas la opciones)
+Y elegimos la opción *Crear un tablero nuevo* (no te pierdas entre todas la opciones)
 ![alt text](image-7.png)
 
 Configuramos el nombre del tablero.
