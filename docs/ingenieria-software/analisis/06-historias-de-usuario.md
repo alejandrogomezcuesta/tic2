@@ -32,8 +32,9 @@ Se trata de pensar en qué usuarios va a tener la aplicación. En nuestro caso, 
 
 !!! info "Define dos tareas en trello"
     Las tareas son:
-    * Crear las historias de usuario para el cliente.
-    * Crear las historais de usuario para el administrador.
+
+    - Crear las historias de usuario para el cliente.
+    - Crear las historais de usuario para el administrador.
   
     Dependiendo del grupo puede que una tarea haya que dividirla en dos para que la hagan dos personas.
 
@@ -45,11 +46,11 @@ Normalmente a las historias de usuario se les pone un número para poder identif
 Ejemplos:
 
 - **HU-01 - Consulta de alojamientos:** Como usuario, quiero explorar el catálogo de habitaciones o parcelas filtrando por tipo para ver las opciones disponibles y su precio base por noche.
-  - Se muestra una cuadrícula con nombre, tipo y descripción del alojamiento.
-  - El usuario puede filtrar por habitación, parcela o suplemento.
+    - Se muestra una cuadrícula con nombre, tipo y descripción del alojamiento.
+    - El usuario puede filtrar por habitación, parcela o suplemento.
 - **HU-02 - Selección de estancia:** Como usuario, quiero seleccionar un alojamiento y ver las fechas disponibles para elegir check-in, check-out y una habitación o parcela libre.
-  - Solo se muestran estancias cuya fecha de entrada sea igual o posterior a la actual.
-  - Una habitación o parcela sin disponibilidad se deshabilita y se muestra como "Ocupada".
+    - Solo se muestran estancias cuya fecha de entrada sea igual o posterior a la actual.
+    - Una habitación o parcela sin disponibilidad se deshabilita y se muestra como "Ocupada".
 - **HU-03 - Creación de la reserva:** Como usuario, quiero iniciar una reserva de estancia para registrarla con mi usuario y la fecha actual, dejando su estado en "Pendiente".
 - **HU-04 - Añadir noches y suplementos:** Como usuario, quiero indicar la cantidad de noches y los huéspedes o suplementos para calcular el importe total.
 - **HU-05 - Procesamiento del pago:** Como usuario, quiero seleccionar un método de pago y confirmar la estancia para cambiar su estado a "Confirmada".
@@ -57,7 +58,6 @@ Ejemplos:
 - **HU-08 - Registro de huésped:** Como usuario, quiero registrar nombre, email, teléfono y tipo de tarifa para obtener mi identificador y reservar estancias.
 - **HU-09 - Historial de reservas:** Como usuario, quiero consultar mis estancias anteriores para revisar su estado, fechas e importe total.
 - **HU-10 - Cancelación de estancia:** Como usuario, quiero cancelar una reserva confirmada antes del check-in para liberar la habitación o parcela.
-
 
 ## Práctica
 
