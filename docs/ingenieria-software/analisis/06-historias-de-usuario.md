@@ -55,6 +55,7 @@ Ejemplos:
 - **HU-04 - Añadir noches y suplementos:** Como usuario, quiero indicar la cantidad de noches y los huéspedes o suplementos para calcular el importe total.
 - **HU-05 - Procesamiento del pago:** Como usuario, quiero seleccionar un método de pago y confirmar la estancia para cambiar su estado a "Confirmada".
 - **HU-06 - Comprobante de alojamiento:** Como usuario, quiero recibir un código localizador o QR al pagar para presentarlo en la recepción del hotel o camping.
+- **HU-07 - Actualización de disponibilidad:** Como sistema, quiero restar las noches reservadas de la disponibilidad de la habitación o parcela para evitar reservas duplicadas.
 - **HU-08 - Registro de huésped:** Como usuario, quiero registrar nombre, email, teléfono y tipo de tarifa para obtener mi identificador y reservar estancias.
 - **HU-09 - Historial de reservas:** Como usuario, quiero consultar mis estancias anteriores para revisar su estado, fechas e importe total.
 - **HU-10 - Cancelación de estancia:** Como usuario, quiero cancelar una reserva confirmada antes del check-in para liberar la habitación o parcela.
